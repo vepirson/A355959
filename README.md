@@ -23,27 +23,60 @@ near 10^15 and 10^16.
 
 87082507068751 was new in the CPU search to 10^14.
 
-## The base-2 rows
+## The sequences k = +-2^m
 
-Write q_p(2) = (2^(p-1) - 1)/p mod p and a^p == a + p t_a (mod p^2). The run records 15 multiples of q_p(2): the
-rows W2, W4, .., W512 (W<a> has the value q_p(a) == j q_p(2) for a = 2^j) and T2, T4, .., T64 (T<a> has the value
-t_a == a j q_p(2), all mod p). For every prime 11 <= p < 10^16 and every row, let v be the value's residue mod p of
-least absolute value. A record (p, row, v) is kept when |v| <= 1000 (for p <= 2001 only v = 0 for W and v = +1 or -1
-for T). W<a> at v means a^(p-1) == 1 + v p (mod p^2), so v = 0 is a Wieferich prime, and T<a> at v means
-(a + v p)^(p-1) == 1 (mod p^2), so T2, T4, T8 at v = +1 are the terms p >= 11 of k = 2, 4, 8. The run wrote 47476
-records, 50 of them exact (`results/records_base2.tsv`). The only zeros of W2 are the Wieferich primes 1093 and 3511.
-The rows T2 to T64 at v = +1 and v = -1 give, complete for 11 <= p < 10^16, the primes with (p + a)^(p-1) == 1 or
-(p - a)^(p-1) == 1 (mod p^2) for a = 2, 4, .., 64 (`results/rows_base2_zeros.tsv`, primes p < 11 are outside the rows
-and not covered). Both files are written from the records by `scripts/rows_base2_results.py`, which re-checks every
-event by its definition.
+All primes 11 <= p < 10^16 with (p + k)^(p-1) == 1 (mod p^2), for k = 2, 4, .., 64 and k = -2, -4, .., -64:
 
-The program has 217 rows over the bases 2, 3, 5, 7 ([DESIGN.md](DESIGN.md)). Only base 2 ran, so only these 15 are
-complete, and nothing is claimed for the others.
+| k | OEIS | terms 11 <= p < 10^16 |
+|---|---|---|
+| 2 | A355959 | 45827 |
+| 4 | | 257 |
+| 8 | A355963 | 1531, 7445287, 87082507068751 |
+| 16 | | 11, 83, 113, 229, 373, 11003 |
+| 32 | | 43, 1997, 3405172531 |
+| 64 | | 316370802825523, 655170761390287 |
+| -2 | | 11 |
+| -4 | | 240960090134627 |
+| -8 | | 11, 3881, 52747, 127507, 1075777271, 4439960957744789 |
+| -16 | | 17 (trivial), 925015841, 20734275269 |
+| -32 | | 13, 31 (trivial), 349, 2593, 451040075579 |
+| -64 | | none |
+
+"Trivial" marks p + k = 1 or -1, which satisfies the relation for every p. Primes p < 11 are not covered (5 is a
+term of k = 2). The only primes 11 <= p < 10^16 with k^(p-1) == 1 (mod p^2) for k = 2, 4, .., 512 are the Wieferich
+primes 1093 and 3511.
+
+How the run finds them: write q_p(2) = (2^(p-1) - 1)/p mod p and k^p == k + p t_k (mod p^2). For k > 0 and p not
+dividing k, (p + k)^(p-1) == 1 (mod p^2) holds exactly when t_k == 1 (mod p), and (p - k)^(p-1) == 1 (mod p^2)
+exactly when t_k == -1 (mod p). For k = 2^j, t_k == k j q_p(2) and q_p(k) == j q_p(2) (mod p). The run computes 15
+multiples of q_p(2), the rows W2, W4, .., W512 (the value q_p(k), k = 2^j, j = 1..9) and T2, T4, .., T64 (the value
+t_k), and keeps a record (p, row, v) when the residue v of the value of least absolute value has |v| <= 1000 (for
+p <= 2001 only v = 0 for W and v = +1 or -1 for T). The table above is the T records at v = +1 and v = -1, and the
+Wieferich line is the W records at v = 0. Records per row:
+
+| row | records | exact | | row | records | exact |
+|---|---|---|---|---|---|---|
+| W2 | 3163 | 2 | | T2 | 3126 | 2 |
+| W4 | 3126 | 2 | | T4 | 3203 | 2 |
+| W8 | 3174 | 2 | | T8 | 3172 | 9 |
+| W16 | 3066 | 2 | | T16 | 3135 | 9 |
+| W32 | 3147 | 2 | | T32 | 3261 | 8 |
+| W64 | 3227 | 2 | | T64 | 3119 | 2 |
+| W128 | 3173 | 2 | | | | |
+| W256 | 3203 | 2 | | | | |
+| W512 | 3181 | 2 | | | | |
+
+47476 records, 50 exact. T2 = 2 q_p(2) equals W4 and T4 = 8 q_p(2) equals W256 as linear forms, so those rows have the
+same records. The script scripts/rows_base2_results.py writes these tables from the records file and re-checks every
+term by its definition with exact integer arithmetic.
+
+The program has 217 rows over the bases 2, 3, 5, 7 (DESIGN.md). Only base 2 ran, so only these 15 are complete, and
+nothing is claimed for the others.
 
 ## Method
 
 For p not dividing k, (p+k)^(p-1) == 1 (mod p^2) is equivalent to k^p == k + p (mod p^2), so k is a hit when
-t_k == 1 (mod p), and t_4, t_8 follow from t_2 by t_ab == a t_b + b t_a (mod p). The primes are sieved on the GPU,
+t_k == 1 (mod p), and t_4, t_8 follow from t_2 by t_(kl) == k t_l + l t_k (mod p). The primes are sieved on the GPU,
 2^p mod p^2 < 2^120 is computed by Montgomery arithmetic on two 64-bit limbs, and every hit is re-checked on the host
 by the definition with exact arithmetic. This is the program of vepirson/A355964 with `--bases 2`. With rows on, the
 power kernel is a copy of its kernel followed by the rows block, and the family fields of its journal lines are
@@ -52,7 +85,7 @@ byte-identical to those of the unchanged program (checked on the card, below).
 The rows: q_p(2) == 2^-1 t_2 (mod p) is computed exactly in 64 bits without a division. For p > 2^32, q_p(2)/p is
 taken as a 32-bit fixed-point fraction, and one addition and one compare per row tell whether the row can be within
 1000 of 0 (a margin proved in DESIGN.md section 8 makes the filter never miss). If one can, the exact values are
-computed. Below 2^32 every prime takes the exact path. A residue guard stops the run if some t_b >= p. Every record
+computed. Below 2^32 every prime takes the exact path. A residue guard stops the run if some t_k >= p. Every record
 is re-checked on the host by its definition with exact 128-bit arithmetic before it is written to the records file.
 
 ## Checks
