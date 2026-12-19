@@ -2,7 +2,7 @@
 """Independent checker for fqgpu and fqfamily journals (primes p with (p+k)^(p-1) == 1 (mod p^2), k = 2..10), and
 for the records of the rows add-on of fqgpu (near-Wieferich records of 217 linear forms in the Fermat quotients).
 
-A copy of public_a355959/scripts/check_journal.py (the checker of the CPU runs), extended 2026-12-10 for fqgpu:
+A copy of scripts/check_journal.py of vepirson/A355963 (the checker of the CPU runs), extended 2026-12-10 for fqgpu:
 the key "bases" (the power chains a line computed, "2357" when absent as in the fqfamily journals), coverage read
 per k, several journals at once (one per GPU), and recomputation by Miller-Rabin for narrow lines near 2^60.
 Extended 2026-12-12 for the rows add-on (items R1 to R9 below). Standard library only, no code in common with the

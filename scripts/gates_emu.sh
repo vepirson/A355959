@@ -1,6 +1,6 @@
 #!/bin/bash
 # gates_emu.sh - gates E1..E8 (and the card gate E9, run only when named) of fqgpu on the CPU emulator (bin/fqgpu_emu), against Python pow, the CPU program
-# fqfamily (bin/fqfamily_cpu, built by build_emu.sh from ../public_a355959/src) and the independent checker.
+# fqfamily (bin/fqfamily_cpu, built by build_emu.sh from a clone of vepirson/A355963 in ../A355963) and the independent checker.
 # Rows add-on (2026-12-12): FQ_ROWS=SPEC runs the search gates with --rows SPEC and checks their records (gate R4 of
 # PLAN_ROWS_V2, see the block above emu_search below), FQ_ROWS_E6 the selection of E6 (default T).
 # Usage: bash scripts/gates_emu.sh [E1 E2 ... E9]   (default: E1 to E8; FQ_THREADS=N sets the emulator threads, default 4;

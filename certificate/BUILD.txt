@@ -1,12 +1,12 @@
 fqgpu: the sources of the run to 10^16 are src/ (certificate/SOURCE_SHA256, 11 files).
 Check: sha256sum -c certificate/SOURCE_SHA256
 The five family files (dev_arith.cuh, emu.hpp, host_slow.hpp, kernels.cuh and the family part of fqgpu.cu) are the
-program of vepirson/A355964. frozen_src/ is an unchanged copy of that program, built only as the reference of gate
-R5. frozen_base/ holds that repository's SOURCE_SHA256 and BUILD.txt verbatim (paths src/, so they do not apply here
-as written). Check of the copy: sed 's#  src/#  frozen_src/#' frozen_base/SOURCE_SHA256_frozen_fqgpu | sha256sum -c
+program of vepirson/A355964. The unchanged program of vepirson/A355964 is the reference of gate R5: scripts/build_emu.sh
+builds it from a clone in ../A355964, checked against that repository's certificate/SOURCE_SHA256. On the card the
+same five files sat in a folder frozen_src/ (the same hashes), so the records below call that build "frozen".
 
 Card build of 2026-12-12 on a rented RTX 5090 (sm_120), host compiler g++ 13.3.0 (Ubuntu 24.04), the 16 source
-hashes on the card (src/ and frozen_src/) equal to the files here:
+hashes on the card (src/ and frozen_src/) equal to the files here and in vepirson/A355964:
 
 CUDA 13.3 (cuda_13.3.r13.3/compiler.38244171_0, V13.3.73)
   nvcc -O3 -std=c++17 -gencode arch=compute_120,code=sm_120 -Xcompiler -pthread -Xptxas -v -o bin/fqgpu src/fqgpu.cu
