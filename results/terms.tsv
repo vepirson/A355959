@@ -1,0 +1,7 @@
+k	oeis	n	p	source
+2	A355959	1	5	OEIS
+2	A355959	2	45827	OEIS
+4	none	1	257	A273775(4)
+8	A355963	1	1531	OEIS
+8	A355963	2	7445287	OEIS
+8	A355963	3	87082507068751	found by the CPU search to 10^14 (vepirson/A355963), confirmed here

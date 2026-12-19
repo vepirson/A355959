@@ -1,0 +1,26 @@
+journal runs/P/rows.journal: 10000 valid lines, 0 malformed (never coverage)
+bases in the journals: ['2']; k with lines: [2, 4, 8]; k required: [2, 4, 8]
+k=2  10000 lines, covered 10000000000000000 of [0, 10000000000000000), prefix [0, 10000000000000000), 0 gaps, 0 overlaps; pi(10^n) - pi(lo) checked at ['10^12', '10^13', '10^14', '10^15', '10^16']: equal; hits 5, 45827
+k=3  no line covers it
+k=4  10000 lines, covered 10000000000000000 of [0, 10000000000000000), prefix [0, 10000000000000000), 0 gaps, 0 overlaps; pi(10^n) - pi(lo) checked at ['10^12', '10^13', '10^14', '10^15', '10^16']: equal; hits 257
+k=5  no line covers it
+k=6  no line covers it
+k=7  no line covers it
+k=8  10000 lines, covered 10000000000000000 of [0, 10000000000000000), prefix [0, 10000000000000000), 0 gaps, 0 overlaps; pi(10^n) - pi(lo) checked at ['10^12', '10^13', '10^14', '10^15', '10^16']: equal; hits 1531, 7445287, 87082507068751
+k=9  no line covers it
+k=10 no line covers it
+first covered k's prefix totals: 279238341033925 primes, checksums rs2 1906259452733097199 rs3 0 rs5 0 rs7 0
+hits (each re-checked: p prime and (p+k)^(p-1) == 1 mod p^2): all 6 confirmed
+hits files ['runs/P/rows.hits']: 6 hits, 0 rejected by the slow path; not in the journal: none; journal hits missing from the files: none
+rows.json rows/rows.json: id cdf1453c569fca59, 217 entries (W 140, R 22, S 10, T 45), every entry re-derived from its definition: equal
+rows lines: 10000 with the rows keys, 10000 accepted (table cdf1453c569fca59, rbad 0, rows_mismatch 0), 0 refused for rbad or rows_mismatch
+records runs/P/rows.journal.records: 47476 record lines, 47476 distinct records (p, row, v), 0 torn-line markers, 0 malformed, 0 unknown rows, 0 NEAR_REJECTED_BY_SLOW_PATH, 0 conflicting
+records checked (label, L, |v| <= L and (p-1)/2, p >= 11 and prime, exact flag, R5f, the value by the definition): all 47476 pass (24618 primes, 1.4 s)
+records against the 10000 accepted rows lines: 10000 lines agree in rn, rnw, rnr, rns, rnt, rnx and rcs, 0 disagree; 47476 records claimed
+family hits against T<k> records at v = +1: 30000 (line, k) pairs compared
+rows W: 9 complete, 131 incomplete; W3 first gap [0, 10000000000000000); W5 first gap [0, 10000000000000000); W6 first gap [0, 10000000000000000); W7 first gap [0, 10000000000000000); W9 first gap [0, 10000000000000000); W10 first gap [0, 10000000000000000); W12 first gap [0, 10000000000000000); W14 first gap [0, 10000000000000000); W15 first gap [0, 10000000000000000); W18 first gap [0, 10000000000000000) and 121 more
+rows R: 0 complete, 22 incomplete; R3/2 first gap [0, 10000000000000000); R4/3 first gap [0, 10000000000000000); R5/4 first gap [0, 10000000000000000); R6/5 first gap [0, 10000000000000000); R7/6 first gap [0, 10000000000000000); R8/7 first gap [0, 10000000000000000); R9/8 first gap [0, 10000000000000000); R10/9 first gap [0, 10000000000000000); R15/14 first gap [0, 10000000000000000); R16/15 first gap [0, 10000000000000000) and 12 more
+rows S: 0 complete, 10 incomplete; S3-2-1 first gap [0, 10000000000000000); S5-3-2 first gap [0, 10000000000000000); P3 first gap [0, 10000000000000000); P4 first gap [0, 10000000000000000); P5 first gap [0, 10000000000000000); P6 first gap [0, 10000000000000000); P7 first gap [0, 10000000000000000); P8 first gap [0, 10000000000000000); P9 first gap [0, 10000000000000000); P10 first gap [0, 10000000000000000)
+rows T: 6 complete, 39 incomplete; T3 first gap [0, 10000000000000000); T5 first gap [0, 10000000000000000); T6 first gap [0, 10000000000000000); T7 first gap [0, 10000000000000000); T9 first gap [0, 10000000000000000); T10 first gap [0, 10000000000000000); T12 first gap [0, 10000000000000000); T14 first gap [0, 10000000000000000); T15 first gap [0, 10000000000000000); T18 first gap [0, 10000000000000000) and 29 more
+rows required (--rows-require b2): 15 entries, 0 incomplete
+RESULT: PASS. k 2,4,8: [0, 10000000000000000) covered by the journal lines, 279238341033925 primes, 6 hits all confirmed from the definition; rows: 10000 accepted lines, 47476 records, 15 required entries cover [0, 10000000000000000) (2.7 s)

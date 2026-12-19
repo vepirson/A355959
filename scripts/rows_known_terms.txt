@@ -1,0 +1,60 @@
+# Known exact values of rows entries above 10^6, re-found by gate R2 (PLAN_ROWS_V2 section 8).
+# Columns: label p v source. v is the symmetric value of the entry at p: 0 for W, R and S rows (p is a Wieferich-type
+# prime of the row), +1 for T<a> (p divides (a + p)^(p-1) - 1, the fqfam family A355959..A355965 for a <= 10).
+# A row W<a^j> has the value j q_p(a), so a Wieferich prime to base a is also an exact value of every W<a^j> in the
+# table: those implied rows are listed too. Every value is verified by the definition (the checker re-checks each
+# record with Python's pow), the source names where the term was first taken from.
+# Sources: OEIS pages as fetched read-only on 2026-12-11 (every A-number below was matched to its row and its terms
+# checked by the definition), and the companion searches (gate E4 terms, A355964 for a = 9, whose
+# page was not among the fetched ones).
+W3 1006003 0 A014127
+W9 1006003 0 A014127 (implied, 9 = 3^2)
+W27 1006003 0 A014127 (implied)
+W81 1006003 0 A014127 (implied)
+W243 1006003 0 A014127 (implied)
+W729 1006003 0 A014127 (implied)
+W5 53471161 0 A123692
+W25 53471161 0 A123692 (implied)
+W125 53471161 0 A123692 (implied)
+W625 53471161 0 A123692 (implied)
+W5 1645333507 0 A123692
+W25 1645333507 0 A123692 (implied)
+W125 1645333507 0 A123692 (implied)
+W625 1645333507 0 A123692 (implied)
+W5 6692367337 0 A123692
+W25 6692367337 0 A123692 (implied)
+W125 6692367337 0 A123692 (implied)
+W625 6692367337 0 A123692 (implied)
+W5 188748146801 0 A123692
+W25 188748146801 0 A123692 (implied)
+W125 188748146801 0 A123692 (implied)
+W625 188748146801 0 A123692 (implied)
+W6 3152573 0 A212583
+W36 3152573 0 A212583 (implied)
+W216 3152573 0 A212583 (implied)
+W10 56598313 0 A045616
+W100 56598313 0 A045616 (implied)
+W1000 56598313 0 A045616 (implied)
+W14 7596952219 0 A234810
+W196 7596952219 0 A234810 (implied)
+W15 119327070011 0 A242741
+W225 119327070011 0 A242741 (implied)
+W18 1284043 0 A244260
+W324 1284043 0 A244260 (implied)
+W20 9377747 0 A242982
+W400 9377747 0 A242982 (implied)
+W20 122959073 0 A242982
+W400 122959073 0 A242982 (implied)
+W30 94727075783 0 A306256
+W900 94727075783 0 A306256 (implied)
+W30 303632117562967 0 A306256
+W900 303632117562967 0 A306256 (implied)
+W40 7036306088681 0 A397320
+R3/2 3842760169 0 A376896
+R3/2 41975417117 0 A376896
+T9 332698495781 1 A355964 (fqfam E4 term)
+T9 36810363184579 1 A355964 (fqfam E4 term)
+T7 1016476523 1 fqfam E4 term
+T7 8918351831 1 fqfam E4 term
+T6 259933847 1 fqfam E4 term
+T8 7445287 1 fqfam E4 term

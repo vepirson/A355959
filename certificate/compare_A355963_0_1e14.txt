@@ -1,0 +1,4 @@
+$ git clone https://github.com/vepirson/A355963 ../public_a355959
+$ python3 scripts/compare_journals.py certificate/rows.journal.gz ../public_a355959/certificate/family.journal.gz --merge --subset --label rows_vs_A355963
+  --subset: 100 of 10000 intervals of certificate/rows.journal.gz compared, 9900 not covered by ../public_a355959/certificate/family.journal.gz and skipped (the totals below are over all intervals of certificate/rows.journal.gz)
+RESULT: PASS rows_vs_A355963. 10000 intervals of certificate/rows.journal.gz (10000 done lines) compared with ../public_a355959/certificate/family.journal.gz (10900 done lines): 279238341033925 primes, hits k2:5, k2:45827, k4:257, k8:1531, k8:7445287, k8:87082507068751, every interval identical (primes, checksums of the bases on, hits of the k searched) (100 matched by merged lines of B)

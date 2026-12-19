@@ -1,0 +1,45 @@
+# Primes 11 <= p < 10^16 with (p + a)^(p-1) == 1 (mod p^2) (sign +) or (p - a)^(p-1) == 1 (mod p^2)
+# (sign -), for a = 2, 4, 8, 16, 32, 64: the records of the rows T<a> with value +1 or -1 in
+# certificate/rows.journal.records.gz, written by scripts/rows_base2_results.py, which re-checks every p below by
+# the definition with exact integer arithmetic. The program records every value with |v| <= 1000 of these rows, so
+# the lists are complete for 11 <= p < 10^16 if the program is correct: scripts/check_journal.py checks every record
+# by its definition and the records of every journal line against its counts and checksum, which catches a lost
+# or altered record but not one the program never found (as for the family hits). Below 10^7 the records equal a
+# brute force by the definition. Primes p < 11 are outside the rows and not listed, although some of them satisfy
+# these relations (for example p = 5, a = 2, sign +, the term 5 of A355959). Sign + with a = 2, 4, 8 gives the
+# terms p >= 11 of A355959, of k = 4 (no OEIS entry) and of A355963.
+# As linear forms in q_p(2), T2 = 2 q_p(2) equals W4 and T4 = 8 q_p(2) equals W256.
+# A line with the note "trivial: p - a = +-1" holds for every p, because (+-1)^(p-1) = 1.
+a	sign	p	note
+2	+	45827	-
+2	-	11	-
+4	+	257	-
+4	-	240960090134627	-
+8	+	1531	-
+8	+	7445287	-
+8	+	87082507068751	-
+8	-	11	-
+8	-	3881	-
+8	-	52747	-
+8	-	127507	-
+8	-	1075777271	-
+8	-	4439960957744789	-
+16	+	11	-
+16	+	83	-
+16	+	113	-
+16	+	229	-
+16	+	373	-
+16	+	11003	-
+16	-	17	trivial: p - a = +-1
+16	-	925015841	-
+16	-	20734275269	-
+32	+	43	-
+32	+	1997	-
+32	+	3405172531	-
+32	-	13	-
+32	-	31	trivial: p - a = +-1
+32	-	349	-
+32	-	2593	-
+32	-	451040075579	-
+64	+	316370802825523	-
+64	+	655170761390287	-

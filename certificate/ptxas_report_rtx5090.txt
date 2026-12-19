@@ -1,0 +1,341 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi15EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi15EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 67 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 190.956 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi14EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi14EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 138.750 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi13EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi13EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 141.818 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi12EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi12EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 106.716 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi11EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi11EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 143.957 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi10EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi10EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 58 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 109.269 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi9EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi9EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 106.929 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi8EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi8EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 74.008 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi7EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi7EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 147.205 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi6EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi6EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 58 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 106.799 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi5EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi5EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 105.764 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi4EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi4EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 49 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 73.597 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi3EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi3EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 51 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 112.328 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi2EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi2EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 78.394 ms
+ptxas info    : Compiling entry function '_Z12k_power_rowsILi1EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_' for 'sm_120'
+ptxas info    : Function properties for _Z12k_power_rowsILi1EEvPKmmPmS2_Pjj7FqFaultPK5FqRowi5FqSel10FqRowFaultS2_S3_jS2_S3_S2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 75.535 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi15ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi15ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 74.814 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi15ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi15ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 73.554 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi14ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi14ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 59.933 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi14ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi14ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 54 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 60.519 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi13ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi13ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 62.222 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi13ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi13ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 61.385 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi12ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi12ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 47.674 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi12ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi12ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 47.001 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi11ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi11ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 61.198 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi11ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi11ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 60.151 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi10ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi10ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 46.680 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi10ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi10ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 45.759 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi9ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi9ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 46.669 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi9ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi9ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 45.939 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi8ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi8ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 34.675 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi8ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi8ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 33.316 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi7ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi7ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 59.501 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi7ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi7ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 56 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 61.904 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi6ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi6ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 46.421 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi6ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi6ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 44.666 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi5ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi5ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 47.070 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi5ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi5ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 45.464 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi4ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi4ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 34.252 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi4ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi4ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 33.436 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi3ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi3ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 47.758 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi3ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi3ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 46.561 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi2ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi2ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 35.007 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi2ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi2ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 33.633 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi1ELb1EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi1ELb1EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 34.776 ms
+ptxas info    : Compiling entry function '_Z7k_powerILi1ELb0EEvPKmmPmS2_PjjS2_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z7k_powerILi1ELb0EEvPKmmPmS2_PjjS2_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 38 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 33.371 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi15EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi15EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 57 registers, used 0 barriers
+ptxas info    : Compile time = 193.556 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi14EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi14EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 0 barriers
+ptxas info    : Compile time = 143.977 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi13EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi13EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 0 barriers
+ptxas info    : Compile time = 140.610 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi12EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi12EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 0 barriers
+ptxas info    : Compile time = 102.904 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi11EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi11EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 0 barriers
+ptxas info    : Compile time = 147.250 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi10EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi10EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 0 barriers
+ptxas info    : Compile time = 104.525 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi9EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi9EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 0 barriers
+ptxas info    : Compile time = 103.393 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi8EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi8EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers
+ptxas info    : Compile time = 69.387 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi7EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi7EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 50 registers, used 0 barriers
+ptxas info    : Compile time = 146.320 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi6EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi6EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 47 registers, used 0 barriers
+ptxas info    : Compile time = 101.112 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi5EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi5EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 0 barriers
+ptxas info    : Compile time = 100.339 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi4EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi4EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 66.887 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi3EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi3EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 44 registers, used 0 barriers
+ptxas info    : Compile time = 104.448 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi2EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi2EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 41 registers, used 0 barriers
+ptxas info    : Compile time = 67.944 ms
+ptxas info    : Compiling entry function '_Z14k_rowtest_trueILi1EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_' for 'sm_120'
+ptxas info    : Function properties for _Z14k_rowtest_trueILi1EEvPKmmPK5FqRowi5FqSel10FqRowFaultmPxPmS8_PjjS9_S8_S8_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 64.291 ms
+ptxas info    : Compiling entry function '_Z9k_rcptestmPm' for 'sm_120'
+ptxas info    : Function properties for _Z9k_rcptestmPm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, used 0 barriers
+ptxas info    : Compile time = 10.579 ms
+ptxas info    : Compiling entry function '_Z15k_rowtest_modesPK8FqRtRandmPK5FqRow5FqSeliPmPjjP11FqRtRandOut' for 'sm_120'
+ptxas info    : Function properties for _Z15k_rowtest_modesPK8FqRtRandmPK5FqRow5FqSeliPmPjjP11FqRtRandOut
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 52 registers, used 0 barriers
+ptxas info    : Compile time = 155.514 ms
+ptxas info    : Compiling entry function '_Z18k_rowtest_contractPK7FqRtRawmP10FqRtRawOut' for 'sm_120'
+ptxas info    : Function properties for _Z18k_rowtest_contractPK7FqRtRawmP10FqRtRawOut
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers
+ptxas info    : Compile time = 237.536 ms
+ptxas info    : Compiling entry function '_Z9k_rowtestPK8FqRtCasemPK5FqRowP7FqRtOuti' for 'sm_120'
+ptxas info    : Function properties for _Z9k_rowtestPK8FqRtCasemPK5FqRowP7FqRtOuti
+    504 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 186 registers, used 0 barriers, 504 bytes cumulative stack size
+ptxas info    : Compile time = 189.597 ms
+ptxas info    : Compiling entry function '_Z9k_scatterPKjmmPKmmPm' for 'sm_120'
+ptxas info    : Function properties for _Z9k_scatterPKjmmPKmmPm
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 21 registers, used 1 barriers, 8192 bytes smem
+ptxas info    : Compile time = 6.498 ms
+ptxas info    : Compiling entry function '_Z7k_countPKjmmPj' for 'sm_120'
+ptxas info    : Function properties for _Z7k_countPKjmmPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 1 barriers, 4096 bytes smem
+ptxas info    : Compile time = 4.060 ms
+ptxas info    : Compiling entry function '_Z13k_sieve_largePjmmmjPKjjj' for 'sm_120'
+ptxas info    : Function properties for _Z13k_sieve_largePjmmmjPKjjj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers
+ptxas info    : Compile time = 12.290 ms
+ptxas info    : Compiling entry function '_Z11k_sieve_segPjmmjPKjjjjS1_7FqFault' for 'sm_120'
+ptxas info    : Function properties for _Z11k_sieve_segPjmmjPKjjjjS1_7FqFault
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 36 registers, used 1 barriers, 4096 bytes smem
+ptxas info    : Compile time = 29.444 ms

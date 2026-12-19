@@ -1,0 +1,32 @@
+Rates of 2026-12-12 on the rented RTX 5090, bin/fqgpu d8d8b7e009a2ee58: one line [X, X + 10^12) per run at
+X = 10^14, 10^15, 10^16, two repeats per cell (both listed). b2 = --bases 2, ball = all bases, c23 = --chunk-log2 23,
+d = the default chunk (2^25), rows off = --rows off, rows on = --rows all. The lines after the table are projections
+of a model fitted to these rates (card hours, cost, equal-time splits over several cards), not measurements.
+
+pos  bases knob      rows off /s       rows on /s on/off-1 repeats (off | on)
+1e14 b2    c23         3.158e+09        3.136e+09   -0.72% 3.167e+09 3.15e+09 | 3.138e+09 3.133e+09
+1e14 b2    d           1.903e+09        1.899e+09   -0.20% 1.905e+09 1.901e+09 | 1.902e+09 1.896e+09
+1e14 ball  c23         9.872e+08        9.829e+08   -0.43% 9.876e+08 9.867e+08 | 9.826e+08 9.832e+08
+1e14 ball  d           8.334e+08        8.306e+08   -0.34% 8.341e+08 8.328e+08 | 8.306e+08 8.306e+08
+1e15 b2    c23         2.865e+09        2.852e+09   -0.46% 2.871e+09 2.859e+09 | 2.856e+09 2.848e+09
+1e15 b2    d           1.457e+09        1.454e+09   -0.20% 1.457e+09 1.456e+09 | 1.458e+09 1.45e+09
+1e15 ball  c23         9.155e+08        9.133e+08   -0.24% 9.15e+08 9.16e+08 | 9.126e+08 9.141e+08
+1e15 ball  d           7.186e+08        7.182e+08   -0.06% 7.189e+08 7.184e+08 | 7.183e+08 7.18e+08
+1e16 b2    c23         2.536e+09        2.529e+09   -0.30% 2.54e+09 2.533e+09 | 2.532e+09 2.525e+09
+1e16 b2    d           1.184e+09        1.184e+09   +0.06% 1.183e+09 1.184e+09 | 1.184e+09 1.184e+09
+1e16 ball  c23         8.336e+08         8.31e+08   -0.31% 8.339e+08 8.334e+08 | 8.312e+08 8.309e+08
+1e16 ball  d           6.228e+08        6.227e+08   -0.01% 6.238e+08 6.219e+08 | 6.229e+08 6.226e+08
+
+[0, 10^16) bases b2 knob d rows on: 52.0 to 64.1 card hours (23 to 28 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 26.0-32.0 / 17.3-21.4 / 13.0-16.0 h
+[0, 10^16) bases b2 knob d rows off: 51.9 to 64.1 card hours (23 to 28 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 26.0-32.0 / 17.3-21.4 / 13.0-16.0 h
+[0, 10^16) bases b2 knob c23 rows on: 26.9 to 30.3 card hours (12 to 13 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 13.5-15.1 / 9.0-10.1 / 6.7-7.6 h
+[0, 10^16) bases b2 knob c23 rows off: 26.8 to 30.2 card hours (12 to 13 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 13.4-15.1 / 8.9-10.1 / 6.7-7.5 h
+[0, 10^16) bases ball knob d rows on: 106.4 to 122.6 card hours (47 to 54 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 53.2-61.3 / 35.5-40.9 / 26.6-30.7 h
+[0, 10^16) bases ball knob d rows off: 106.4 to 122.6 card hours (47 to 54 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 53.2-61.3 / 35.5-40.9 / 26.6-30.6 h
+[0, 10^16) bases ball knob c23 rows on: 84.3 to 92.4 card hours (37 to 41 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 42.1-46.2 / 28.1-30.8 / 21.1-23.1 h
+[0, 10^16) bases ball knob c23 rows off: 84.1 to 92.1 card hours (37 to 41 $ at 0.44 $/h); wall on 2 / 3 / 4 cards 42.0-46.0 / 28.0-30.7 / 21.0-23.0 h
+RESULT: 24 configurations read
+
+bases 2 rows on knob c23, 2 cards, equal-time boundaries (model, grid 10^12): 5.027e+15, each card about 15.1 h
+bases 2 rows on knob c23, 3 cards, equal-time boundaries (model, grid 10^12): 3.369e+15, 6.684e+15, each card about 10.1 h
+bases 2 rows on knob c23, 4 cards, equal-time boundaries (model, grid 10^12): 2.54e+15, 5.027e+15, 7.513e+15, each card about 7.6 h

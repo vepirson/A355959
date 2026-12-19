@@ -1,0 +1,31 @@
+fqgpu: the sources of the run to 10^16 are src/ (certificate/SOURCE_SHA256, 11 files).
+Check: sha256sum -c certificate/SOURCE_SHA256
+The five family files (dev_arith.cuh, emu.hpp, host_slow.hpp, kernels.cuh and the family part of fqgpu.cu) are the
+program of vepirson/A355964. frozen_src/ is an unchanged copy of that program, built only as the reference of gate
+R5. frozen_base/ holds that repository's SOURCE_SHA256 and BUILD.txt verbatim (paths src/, so they do not apply here
+as written). Check of the copy: sed 's#  src/#  frozen_src/#' frozen_base/SOURCE_SHA256_frozen_fqgpu | sha256sum -c
+
+Card build of 2026-12-12 on a rented RTX 5090 (sm_120), host compiler g++ 13.3.0 (Ubuntu 24.04), the 16 source
+hashes on the card (src/ and frozen_src/) equal to the files here:
+
+CUDA 13.3 (cuda_13.3.r13.3/compiler.38244171_0, V13.3.73)
+  nvcc -O3 -std=c++17 -gencode arch=compute_120,code=sm_120 -Xcompiler -pthread -Xptxas -v -o bin/fqgpu src/fqgpu.cu
+  bin/fqgpu            d8d8b7e009a2ee58bfaa5c83a83cdb30ce7c6337b68786915bf55cd96a1fed29  (3919840 bytes)
+  nvcc -O3 -std=c++17 -gencode arch=compute_120,code=sm_120 -Xptxas -v -o bin/fqgpu_frozen frozen_src/fqgpu.cu
+  bin/fqgpu_frozen     6afd3fae89ebd9d3fdcc41aab0faeff5e35158d35113a4915ae2091a4b0a64d3
+CPU emulator (g++ -O3 -march=native -std=c++17 -pthread -Wall -Wextra -DEMU -x c++ src/fqgpu.cu)
+  bin/fqgpu_emu        4607fdeced5692cb6dd50b7b66621117b5421e8398c1066e0b83516fb1603478
+  bin/fqgpu_emu_frozen e6dec27c8cbab9e614bbdda60f2c7f80035cfe3fb6a6736940e4ccc74d6dcb6b
+  bin/fqfamily_cpu     749b83a894bbb94b936714c80f53a67d669ca2791c99ee48b93fdec35a45f1b3  (the reference CPU program fqfamily of the gates,
+                       built by scripts/build_emu.sh from the source of vepirson/A355963)
+
+ptxas: no errors or warnings, no spills (certificate/ptxas_report_rtx5090.txt). k_power_rows<15> uses 67 registers
+against 56 for k_power<15, false>, the other masks 48 to 60 against 38 to 56.
+SASS (cuobjdump -sass, addresses and comments removed, and also with the encodings kept): all 34 family kernels
+(k_power<*>, k_sieve_seg, k_sieve_large, k_count, k_scatter) are identical between bin/fqgpu and bin/fqgpu_frozen
+(certificate/sass_frozen_kernels_rtx5090.txt). k_power_rows<15> has 3272 instructions against 1568 for
+k_power<15, false>.
+
+Card gates of the same binary: certificate/gates_rtx5090_verdicts.txt. The run to 10^16 used this bin/fqgpu: every
+line of certificate/rows.journal.gz and certificate/rows.hits carries build d8d8b7e009a2ee58. A binary built with
+another compiler or for another card must pass the card gates again before it writes a production journal.

@@ -1,0 +1,12 @@
+bin/
+runs/
+__pycache__/
+plan_scratch/
+PLAN_ROWS.md
+PLAN_ROWS_V2.md
+PLAN_ROWS_OWNER_ANSWERS_2026-12-12.md
+IMPL_STATUS_ROWS.md
+CARD_RUNBOOK.md
+scripts/card_session.sh
+scripts/card_bench_knobs.sh
+scripts/card_chain_prod.sh

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this program or its data, please cite it as below."
+title: "A355959 and other base 2 prime sequences to 10^16 on a GPU"
+abstract: >-
+  Every prime p below 10^16 tested in base 2 by a CUDA program on one RTX 5090: (p+k)^(p-1) == 1 (mod p^2) for
+  k = 2, 4, 8 (OEIS A355959, k = 4, A355963), with no new term, and the records of 15 linear forms in the Fermat
+  quotient q_p(2): the near-Wieferich primes with |q_p(2)| small and the primes p with (p + a)^(p-1) == 1 or
+  (p - a)^(p-1) == 1 (mod p^2) for a = 2, 4, ..., 64.
+authors:
+  - family-names: "Veselovac"
+    given-names: "Matej"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/vepirson/A355959"
+references:
+  - type: software
+    title: "A355959 to A355965 to 10^14 on a CPU"
+    authors:
+      - family-names: "Veselovac"
+        given-names: "Matej"
+    repository-code: "https://github.com/vepirson/A355963"
+  - type: software
+    title: "A355959 to A355965 to 10^15 on a GPU"
+    authors:
+      - family-names: "Veselovac"
+        given-names: "Matej"
+    repository-code: "https://github.com/vepirson/A355964"
+keywords:
+  - "OEIS A355959"
+  - "OEIS A355963"
+  - "Fermat quotients"
+  - "Wieferich primes"
+  - "CUDA"
+  - "exhaustive search"

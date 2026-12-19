@@ -1,0 +1,6 @@
+HIT k=2 p=5 target=p+k slowcheck=ok t=2026-12-13T00:27:44Z interval=[0,1000000000000) bases=2 run=2026-12-13T00:27:34Z-15547 build=d8d8b7e009a2ee58
+HIT k=4 p=257 target=p+k slowcheck=ok t=2026-12-13T00:27:44Z interval=[0,1000000000000) bases=2 run=2026-12-13T00:27:34Z-15547 build=d8d8b7e009a2ee58
+HIT k=8 p=1531 target=p+k slowcheck=ok t=2026-12-13T00:27:44Z interval=[0,1000000000000) bases=2 run=2026-12-13T00:27:34Z-15547 build=d8d8b7e009a2ee58
+HIT k=2 p=45827 target=p+k slowcheck=ok t=2026-12-13T00:27:44Z interval=[0,1000000000000) bases=2 run=2026-12-13T00:27:34Z-15547 build=d8d8b7e009a2ee58
+HIT k=8 p=7445287 target=p+k slowcheck=ok t=2026-12-13T00:27:44Z interval=[0,1000000000000) bases=2 run=2026-12-13T00:27:34Z-15547 build=d8d8b7e009a2ee58
+HIT k=8 p=87082507068751 target=p+k slowcheck=ok t=2026-12-13T00:41:50Z interval=[87000000000000,88000000000000) bases=2 run=2026-12-13T00:27:34Z-15547 build=d8d8b7e009a2ee58

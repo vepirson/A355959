@@ -1,0 +1,39 @@
+A/B of 2026-12-12 on a rented RTX 5090, [10^15, 10^15 + 10^12) in one line per run, three repeats in rotated
+order. A: the unchanged family program (bin/fqgpu_frozen), B: --rows off, C: --rows all, D: --rows all
+--rows-filter 2 (every prime on the exact path), E: the unchanged program --bases 2, F: --bases 2 --rows all.
+
+run       exit         primes           rate/s   sieve_s   power_s    wall_s
+A1           0    28952450479        722393241      12.6      27.0      40.7
+A2           0    28952450479        719019610      12.6      27.2      40.8
+A3           0    28952450479        719616250      12.6      27.1      40.9
+B1           0    28952450479        719983475      12.6      27.1      40.9
+B2           0    28952450479        719128793      12.6      27.2      40.9
+B3           0    28952450479        719264995      12.6      27.2      41.0
+C1           0    28952450479        720047103      12.6      27.1      40.9
+C2           0    28952450479        719571653      12.6      27.2      40.9
+C3           0    28952450479        718146297      12.6      27.3      41.0
+D1           0    28952450479        590261384      12.6      36.0      49.8
+D2           0    28952450479        591148027      12.6      35.9      50.0
+D3           0    28952450479        588333651      12.6      36.1      49.9
+E1           0    28952450479       1457536279      12.6       6.8      20.5
+E2           0    28952450479       1459855316      12.6       6.8      20.5
+E3           0    28952450479       1454422393      12.6       6.8      20.5
+F1           0    28952450479       1457243635      12.6       6.8      20.6
+F2           0    28952450479       1458624579      12.6       6.8      20.5
+F3           0    28952450479       1456958158      12.6       6.8      20.8
+warmup       0    28952450479        726201227      12.6      26.8      40.5
+
+ratios (rate of X / rate of ref - 1, percent; negative = slower)
+B/A - 1: -0.33 +0.02 -0.05  mean -0.12  spread 0.35 pp
+C/A - 1: -0.32 +0.08 -0.20  mean -0.15  spread 0.40 pp
+D/A - 1: -18.29 -17.78 -18.24  mean -18.11  spread 0.51 pp
+F/E - 1: -0.02 -0.08 +0.17  mean +0.02  spread 0.26 pp
+spread of A: 0.47 pp of its mean 7.203e+08 primes/s
+spread of E: 0.37 pp of its mean 1.457e+09 primes/s
+RESULT: 19 runs read
+
+Family part of the journal lines (scripts/compare_family_lines.py, repeat 1):
+RESULT: PASS. compare_family_lines: runs/ab/A1.journal and runs/ab/B1.journal, 1 lines, 0 differ after masking wall_s, t_start, t_end, run, build.
+RESULT: PASS. compare_family_lines --strip-rows: runs/ab/A1.journal and runs/ab/C1.journal, 1 lines, 0 differ after masking wall_s, t_start, t_end, run, build and removing the rows keys.
+RESULT: PASS. compare_family_lines --strip-rows: runs/ab/A1.journal and runs/ab/D1.journal, 1 lines, 0 differ after masking wall_s, t_start, t_end, run, build and removing the rows keys.
+RESULT: PASS. compare_family_lines --strip-rows: runs/ab/E1.journal and runs/ab/F1.journal, 1 lines, 0 differ after masking wall_s, t_start, t_end, run, build and removing the rows keys.
